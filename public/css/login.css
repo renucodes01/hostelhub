@@ -1,0 +1,23 @@
+:root{--navy:#12305a;--navy2:#0c2243;--green:#1f8a63;--green2:#17704f;--line:#dde4ec;--muted:#5b6b7c}
+body.login-page{font-family:'Source Sans 3',sans-serif;background:#f6f8fa;color:#14202e;margin:0}
+.login-page h1,.login-page .form-title,.login-page .side-brand{font-family:'Source Serif 4',serif}
+.login-shell{display:grid;grid-template-columns:minmax(320px,42%) 1fr;min-height:100vh}
+.login-side{color:#fff;padding:2.2rem 2.6rem;display:flex;flex-direction:column;justify-content:space-between;
+ background:linear-gradient(180deg,rgba(12,34,67,.92),rgba(12,34,67,.8)),url(../img/campus.jpg) center/cover,url(../img/campus.svg) center/cover,var(--navy)}
+.login-side h1{font-weight:700;font-size:clamp(1.7rem,2.6vw,2.3rem);line-height:1.2;max-width:16ch}
+.login-side p{color:#d6e2f2;max-width:38ch;margin:0}
+.side-brand{display:flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:700;font-size:1.4rem}
+.brand-mark{width:40px;height:40px;border-radius:8px;background:#fff;color:var(--navy);display:grid;place-items:center;font-size:1.2rem}
+.back-link{color:#c7d4e6;text-decoration:none}.back-link:hover{color:#fff}
+.login-main{display:flex;align-items:center;justify-content:center;padding:2rem 1rem}
+.login-page .auth-card{max-width:480px;width:100%;background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:10px;padding:2rem;box-shadow:0 10px 30px rgba(18,48,90,.08)}
+.form-title{font-weight:700;color:var(--navy);font-size:1.6rem}
+.login-page .nav-pills{background:#eef2f6;border-radius:8px;padding:4px}
+.login-page .nav-pills .nav-link{border-radius:6px;color:#3b4b5c;font-weight:600}
+.login-page .nav-pills .nav-link.active{background:var(--navy);color:#fff}
+.login-page .form-control,.login-page .form-select{border-radius:6px;border-color:#c9d3df;padding:.6rem .8rem}
+.login-page .form-control:focus,.login-page .form-select:focus{border-color:var(--green);box-shadow:0 0 0 .2rem rgba(31,138,99,.2)}
+.login-page .form-label{font-weight:600}
+.btn-green{background:var(--green);color:#fff;border:0;border-radius:6px;font-weight:600;padding:.7rem 1.4rem}
+.btn-green:hover{background:var(--green2);color:#fff}
+@media(max-width:767px){.login-shell{grid-template-columns:1fr}.login-side{padding:1.4rem;gap:1rem}.login-side h1{font-size:1.4rem}.login-side p,.back-link{display:none}}

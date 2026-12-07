@@ -1,0 +1,49 @@
+:root{--navy:#12305a;--navy2:#0c2243;--green:#1f8a63;--green2:#17704f;--paper:#f6f8fa;--ink:#14202e;--muted:#5b6b7c;--line:#dde4ec}
+body.home{font-family:'Source Sans 3',sans-serif;background:#fff;color:var(--ink);line-height:1.6}
+.home h1,.home h2,.home h3,.home .brand-name{font-family:'Source Serif 4',serif;letter-spacing:-.01em}
+.home a:focus-visible,.home .btn:focus-visible{outline:3px solid #ffd166;outline-offset:2px}
+/* top bar */
+.utility{background:var(--navy2);color:#c7d4e6;font-size:.85rem;padding:.4rem 0}
+.utility a{color:#c7d4e6;text-decoration:none;margin-left:1.2rem}.utility a:hover{color:#fff}
+.site-nav{background:#fff;border-bottom:3px solid var(--green);position:sticky;top:0;z-index:50}
+.site-nav .navbar-brand{display:flex;align-items:center;gap:.7rem;color:var(--navy)}
+.brand-mark{width:42px;height:42px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:1.3rem}
+.brand-name{font-weight:700;font-size:1.35rem;line-height:1}
+.brand-sub{display:block;font-family:'Source Sans 3',sans-serif;font-size:.72rem;color:var(--muted);font-weight:500;margin-top:3px}
+.site-nav .nav-link{color:var(--ink);font-weight:600;padding:.9rem 1rem}
+.site-nav .nav-link:hover{color:var(--green)}
+.btn-navy{background:var(--navy);color:#fff;border:0;border-radius:6px;font-weight:600;padding:.6rem 1.3rem}
+.btn-navy:hover{background:var(--navy2);color:#fff}
+.btn-green{background:var(--green);color:#fff;border:0;border-radius:6px;font-weight:600;padding:.7rem 1.4rem}
+.btn-green:hover{background:var(--green2);color:#fff}
+/* hero */
+.hero-college{position:relative;color:#fff;padding:5.5rem 0 6rem;
+ background:linear-gradient(90deg,rgba(12,34,67,.94) 0%,rgba(12,34,67,.78) 55%,rgba(12,34,67,.45) 100%),url(../img/campus.jpg) center/cover,url(../img/campus.svg) center/cover,var(--navy)}
+.hero-college h1{font-weight:700;font-size:clamp(2rem,4vw,3rem);line-height:1.12;max-width:22ch}
+.hero-college p.lead{max-width:52ch;color:#d6e2f2;font-size:1.15rem}
+.access{background:#fff;color:var(--ink);border-radius:10px;padding:1.6rem;border-top:5px solid var(--green);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.access h2{font-size:1.25rem;margin-bottom:1rem}
+.access a.row-link{display:flex;align-items:center;gap:.9rem;padding:.9rem 1rem;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);margin-bottom:.7rem}
+.access a.row-link:hover{border-color:var(--green);background:#f1faf6}
+.access .ic{width:40px;height:40px;border-radius:8px;display:grid;place-items:center;font-size:1.2rem;color:#fff;flex:none}
+.access small{color:var(--muted);display:block;line-height:1.3}
+/* sections */
+.sec{padding:4.5rem 0}.sec.alt{background:var(--paper)}
+.sec h2{font-weight:700;font-size:clamp(1.6rem,3vw,2.2rem);color:var(--navy)}
+.sec .intro{color:var(--muted);max-width:60ch}
+.role{background:#fff;border:1px solid var(--line);border-radius:10px;padding:2rem;height:100%}
+.role.student{border-top:5px solid var(--navy)}.role.warden{border-top:5px solid var(--green)}
+.role h3{font-size:1.4rem;color:var(--navy)}
+.role ul{list-style:none;padding:0;margin:1.2rem 0 0}
+.role li{display:flex;gap:.7rem;padding:.55rem 0;border-bottom:1px solid var(--line)}
+.role li:last-child{border:0}
+.role li i{color:var(--green);margin-top:3px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.step{padding:1.8rem;border-right:1px solid var(--line)}.step:last-child{border:0}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;font-weight:700;margin-bottom:.9rem}
+.step h3{font-size:1.15rem;color:var(--navy)}.step p{color:var(--muted);margin:0}
+.cta-band{background:var(--green);color:#fff;padding:2.6rem 0}
+.cta-band h2{color:#fff;font-size:1.6rem;margin:0}
+.site-footer{background:var(--navy2);color:#aebdd2;padding:2.2rem 0;font-size:.92rem}
+.site-footer a{color:#aebdd2}
+@media(max-width:767px){.steps{grid-template-columns:1fr}.step{border-right:0;border-bottom:1px solid var(--line)}.hero-college{padding:3.5rem 0}.utility .d-none-sm{display:none}}

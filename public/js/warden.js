@@ -28,7 +28,7 @@ function loadStats() {
     $('#stBeds').text(s.occupied + ' / ' + s.capacity);
     $('#stCollected').text(money(s.feeCollected));
     $('#stPending').text(money(s.feePending));
-    drawChart('chOcc', 'doughnut', ['Occupied', 'Vacant'], [s.occupied, s.vacant], ['#6366f1', '#10b981']);
+    drawChart('chOcc', 'doughnut', ['Occupied', 'Vacant'], [s.occupied, s.vacant], ['#12305a', '#10b981']);
     drawChart('chComp', 'bar', ['Open', 'In Progress', 'Resolved'], [s.complaints.Open, s.complaints['In Progress'], s.complaints.Resolved], ['#ef4444', '#f59e0b', '#10b981']);
     charts.chComp.options.plugins.legend.display = false; charts.chComp.update();
   });

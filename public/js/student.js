@@ -11,7 +11,7 @@ $('.sidebar .nav-item[data-sec]').on('click', function () {
 
 function loadProfile() {
   api('GET', '/auth/me').done((u) => {
-    $('#pName').text(u.name); $('#pEmail').text(u.email);
+    $('#pName').text(u.name); $('#pInitial').text((u.name || '?').trim().charAt(0).toUpperCase()); $('#pEmail').text(u.email);
     $('#pPhone').val(u.phone); $('#pCourse').val(u.course); $('#pYear').val(u.year || '1st Year');
     $('#pGName').val(u.guardianName); $('#pGPhone').val(u.guardianPhone);
     if (u.room) {
